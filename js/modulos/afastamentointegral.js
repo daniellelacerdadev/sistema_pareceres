@@ -101,6 +101,14 @@ const interrupcao = [
 const encerramento = [
     {
         titulo:
+        "Para encerramento antecipado do afastamento integral",
+
+        pagina:
+        "../pareceres/afastamento-integral/afastint-encerramento.html"
+    },
+
+    {
+        titulo:
         "Para encerramento antecipado do afastamento integral prorrogado",
 
         pagina:
@@ -229,7 +237,7 @@ btnEncerramento.addEventListener("click", function () {
 
     atualizarBreadcrumb(
          "../index.html",
-        "Encerramento antecipado para afastamento prorrogado",
+        "Encerramento antecipado para afastamento integral",
         "Afastamento Integral",
         "afastintegral.html"
     );
