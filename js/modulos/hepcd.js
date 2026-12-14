@@ -42,7 +42,7 @@ const encerramento = [
         "Para encerramento antecipado do horário especial para servidor PcD",
 
         pagina:
-        "../pareceres/horario-especial-pcd/he-encer-servidor.html"
+        "../pareceres/horario-especial-pcd/hepcd-encer-servidor.html"
     },
 
 {
@@ -50,7 +50,7 @@ const encerramento = [
         "Para encerramento antecipado do horário especial para servidor com familiar PcD",
 
         pagina:
-        "../pareceres/horario-especial-pcd/he-encer-familiar.html"
+        "../pareceres/horario-especial-pcd/hepcd-encer-familiar.html"
     }
 ];
 
